@@ -1,0 +1,10 @@
+{
+  "id":"./",
+  "name":"صدقة جارية على روح إسلام عزت",
+  "short_name":"صدقة إسلام",
+  "description":"قرآن وأذكار وسبحة إلكترونية ودعاء على روح المرحوم إسلام عزت",
+  "lang":"ar","dir":"rtl","start_url":"./","scope":"./",
+  "display":"standalone","orientation":"portrait",
+  "background_color":"#faf7ef","theme_color":"#073d32",
+  "icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
